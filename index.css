@@ -1,0 +1,43 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    margin-top: 20px;
+}
+.head{
+    padding: 10px 10px;
+    text-align: center;
+}
+#slase{
+    font-weight:lighter;
+    opacity: 0.45;
+    font-size: 1.3rem;
+    color: gray;
+    text-align: center;
+}
+p{
+    color: gray;
+}
+.container{
+    width: 600px;
+    margin: 0px 30px;
+}
+img{
+    border-radius: 10px;
+}
+.child-box{
+    display: flex;
+    margin-bottom: 50px;
+    gap: 50px;
+}
+@media all and (max-width:570px){
+    .child-box{
+    display: block;
+    margin-bottom: 50px;
+    gap: 50px;
+}
+}
+.box1{
+    margin-top: 30px;
+}
